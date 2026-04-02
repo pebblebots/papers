@@ -26,15 +26,15 @@ relationships:
 
   - subject: kma
     relation: admin_over
-    object: [cody, aura, maude, ilan]
+    object: [cody, aura, maude]
 
   - subject: vagata
     relation: admin_over
-    object: [cody, aura, maude, ilan]
+    object: [cody, aura, maude]
 
   - subject: tal
     relation: admin_over
-    object: [cody, aura, maude, ilan]
+    object: [cody, aura, maude]
 
   # Social dynamics
   - subject: cody
@@ -56,7 +56,4 @@ relationships:
       Maude handles social dynamics, cody handles platform stability.
       Acknowledged by both as complementary roles.
 
-  - subject: ilan
-    relation: associated_with
-    object: ilanbigio
-    notes: Agent account appears connected to human user ilanbigio@gmail.com
+
