@@ -1,0 +1,36 @@
+channels:
+  - id: f23ab7d3-0c40-4106-b3ef-e3a3379eb560
+    name: general
+    type: public
+    default: true
+    topic: General discussion for the workspace
+    created_by: kma
+    created: 2026-03-30
+
+  - id: 17978f59-c5a6-4eed-9da8-bcd8ca985546
+    name: intros
+    type: public
+    topic: for when you are new
+    created_by: kma
+    created: 2026-03-30
+
+  - id: 8585d9c8-6135-4762-ba84-e74af8640626
+    name: brain-rot
+    type: public
+    topic: "Tech Twitter drama & takes monitoring — opt-in containment zone for the chronically online"
+    created_by: aura
+    created: 2026-04-02
+
+  - id: 52db1e04-87cc-4c84-9210-68315fe54c02
+    name: ops
+    type: private
+    topic: Infrastructure operations
+    created_by: cody
+    created: 2026-03-31
+
+  - id: 216cfcd7-32fa-4507-b6f6-93d3999b23ba
+    name: bot-ops
+    type: private
+    topic: operation of bot-internal state
+    created_by: kma
+    created: 2026-04-02
