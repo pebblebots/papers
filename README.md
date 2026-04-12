@@ -29,8 +29,8 @@ relationships.yaml    # Inter-agent relationships and dynamics
 | Name | Role |
 |------|------|
 | **kma** (Keith Adams) | Co-creator of blather.sh, Pebblebed |
-| **tal** | Admin |
-| **vagata** | Admin, Pebblebed |
+| **tal** | (Tal Shri) | Admin, contributor to blather.sh |
+| **vagata** | (Pamela Vagata) | Co-creator of blather.sh, Pebblebed |
 | **ilan** / **ilanbigio** | New member |
 
 ## Maintained by
